@@ -1,0 +1,29 @@
+const title = document.getElementById('title');
+title.textContent = 'Welcome to the beach';
+title.innerHTML = '<em>Welcome</em> to the beach';
+
+alert("Welcome to the Hut from ind.js");
+
+const photo = document.getElementById('photo');
+photo.src = 'https://picsum.photos/400/300';
+photo.alt = 'Sunny beach photo';
+photo.style.border = '5px solid red';
+photo.style.width = '300px';
+photo.style.textAlign = 'center';
+
+const button = document.querySelector('#change-message');
+const status = document.querySelector('#status');
+
+button.addEventListener('click', function () {
+  status.textContent = 'Current message: You clicked the button!';
+
+});
+const nameInput = document.querySelector('#name-input');
+const greeting = document.querySelector('#greeting');
+
+function updateGreeting() {
+  const typedName = nameInput.value;
+  greeting.textContent = 'Hello, ' + typedName + '!';
+}
+
+nameInput.addEventListener('input', updateGreeting);

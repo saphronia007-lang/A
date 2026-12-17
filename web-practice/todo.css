@@ -1,0 +1,32 @@
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Make the whole page background and center the app */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* The main card area */
+main {
+  background: white;
+  margin-top: 40px;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 480px;
+}
+
+/* Give list some breathing room */
+#todo-list {
+  margin-top: 20px;
+  padding-left: 0;
+}

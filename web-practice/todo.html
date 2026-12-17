@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="todo.css">
+  </head>
+  <body>
+    <main>
+      <h1>My To-Do List</h1>
+
+      <form action="/todo">
+        <label for="new-task">New task:</label>
+        <input id="new-task" name="todoItem" type="text">
+        <button type="submit">Add</button>
+      </form>
+      <p id="task-counter">0 tasks left</p>
+
+      <ul id="todo-list">
+        <!-- tasks will be added here -->
+      </ul>
+    </main>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
